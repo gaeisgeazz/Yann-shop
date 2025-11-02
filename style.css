@@ -1,0 +1,98 @@
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #fffdfd;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+
+    .logo {
+      width: 50px;
+      height: 50px;
+      border-radius: 8px;
+    }
+
+    .navbar {
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .product-card {
+      border: 1px solid #eee;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #fff;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .product-image {
+      height: 180px;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .product-info {
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .fade-section {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+
+    .fade-section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .cart-item {
+      border-bottom: 1px solid #ddd;
+      padding: 10px 0;
+    }
+
+    .contact-btn {
+      font-size: 1.4rem;
+      border-radius: 50%;
+      padding: 12px 15px;
+      background-color: #4ce83e;
+      color: white;
+      transition: 0.3s;
+    }
+
+    .btn-primar {
+      font-size: 1.4rem;
+      background-color: #1e6fe9;
+      color: white;
+      border-radius: 50%;
+      padding: 12px 15px;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn-infos {
+      font-size: 1.4rem;
+      background-color: #333;
+      color: #ffffff;
+      border-radius: 50%;
+      padding: 12px 15px;
+      transition: background-color 0.3s ease;
+    }
+
+    .contact-btn:hover {
+      background-color: #c2276b;
+    }
+
+    .footer {
+      background: #111;
+      color: #bbb;
+    }
+    @media (max-width:567px) {
+      .title-site, .logo, .text-secondary{
+        display: none;
+      }
+      
+    }
